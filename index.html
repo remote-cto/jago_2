@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jago_2</title>
+  <link rel="manifest" href="manifest.json" />
+  <meta name="theme-color" content="#1E90FF" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app-container">
+    <h1>⏰ Jago_2</h1>
+    <p>Set the number of hours after which the alarm should ring:</p>
+    <input type="number" id="hoursInput" placeholder="Enter hours" min="1" />
+    <button id="setAlarmBtn">Set Alarm</button>
+    <p id="alarmTime"></p>
+    <p id="status"></p>
+    <button id="stopAlarmBtn" style="display:none;">Stop Alarm</button>
+  </div>
+
+  <audio id="alarmSound" loop>
+    <source src="alarm.mp3" type="audio/mpeg" />
+  </audio>
+
+  <script src="app.js"></script>
+</body>
+</html>
